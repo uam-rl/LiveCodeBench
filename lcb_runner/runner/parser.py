@@ -118,6 +118,12 @@ def get_args():
         help="Folder name to save the custom output results (output file folder modified if None)",
     )
     parser.add_argument("--dtype", type=str, default="bfloat16", help="Dtype for vllm")
+    parser.add_argument(
+        "--max_model_len",
+        type=int,
+        default=None,
+        help="Max model context length for vllm (defaults to model's native max)",
+    )
     # Added to avoid running extra generations (it's slow for reasoning models)
     parser.add_argument(
         "--start_date",

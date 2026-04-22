@@ -625,6 +625,14 @@ LanguageModelList: list[LanguageModel] = [
         datetime(2023, 1, 1),
         link="https://mistral.ai/news/codestral/",
     ),
+    ## Qwen3.5
+    LanguageModel(
+        "Qwen/Qwen3.5-9B",
+        "Qwen3.5-9B",
+        LMStyle.QwQ,
+        datetime(2025, 1, 1),
+        link="https://huggingface.co/Qwen/Qwen3.5-9B",
+    ),
     ## QwQ
     LanguageModel(
         "Qwen/QwQ-32B-Preview",
